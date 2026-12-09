@@ -1197,6 +1197,7 @@ function homePage() {
     <figure class="home-hero-media"><img src="/assets/home-bakery-banner-1600.webp" srcset="/assets/home-bakery-banner-800.webp 800w, /assets/home-bakery-banner-1600.webp 1600w" sizes="100vw" width="1600" height="900" fetchpriority="high" decoding="async" alt="Baking paper, cupcake liners and parchment prepared in a bakery kitchen"><figcaption>Paper formats selected around real baking workflows</figcaption></figure>
   </section>
   <section class="trust-strip" aria-label="LANGMAI trust advantages"><span>Founded in ${company.founded}</span><span>${company.plant} manufacturing site</span><span>Product-specific document support</span><span>OEM and private-label programs</span></section>
+  <section class="section brand-intro"><div class="section-heading"><p class="eyebrow">About LANGMAI</p><h2>LANGMAI is a baking paper manufacturer in Jinhua, China</h2></div><p>LANGMAI (Jinhua Langmai Daily-Using Co., Ltd.) manufactures baking paper and food paper packaging at our own factory in Jinhua, Zhejiang, China. Our main product lines are silicone-coated baking parchment paper in sheets, rolls and die-cut formats; paper cake cups and muffin liners; interfolded deli and wax paper; and greaseproof food wrapping paper, with custom flexographic printing for private-label programs. We supply importers, distributors, foodservice groups, bakery chains and private-label brands worldwide on wholesale and OEM terms, and we confirm paper construction, print and destination-market documents before quotation. Buyers comparing specifications can review our <a class="text-link" href="/products/">baking paper and food paper product range</a> or request a <a class="text-link" href="/inquiry/#sample">sample</a> against their own application.</p></section>
   <section class="reference-solutions section"><div class="section-heading"><p class="eyebrow">Solutions for every baking need</p><h2>One-stop paper solutions for bakery production, foodservice and retail.</h2></div><div class="reference-product-grid">
     <a href="/products/cake-cups/"><img src="/assets/home-generated-cups.png" alt="Colorful paper baking cups"><h3>Baking Cups</h3><p>Standard, tulip, muffin and custom shapes</p><strong>Explore →</strong></a>
     <a href="/products/baking-parchment-paper/"><img src="/assets/home-generated-parchment.png" alt="Baking parchment paper"><h3>Baking Parchment Paper</h3><p>Sheets, rolls and die-cut sizes</p><strong>Explore →</strong></a>
@@ -1211,8 +1212,8 @@ function homePage() {
   ${ctaBand("Ready to review your next food paper packaging program?")}`;
   return layout({
     route: "/",
-    title: "Custom Baking Paper & Cupcake Liners Manufacturer | LANGMAI",
-    description: "Direct factory for wholesale parchment paper, greaseproof rolls & baking cups. FDA/EU food-grade certified, custom printing & sizes. Request free samples!",
+    title: "LANGMAI Baking Paper Manufacturer in China | Wholesale",
+    description: "LANGMAI makes baking parchment, cake cups, deli and greaseproof paper in China for wholesale and private label. Get specs, samples and a fast quote.",
     content,
     schema: [websiteSchema()],
     bodyClass: "preview-home",
@@ -1372,7 +1373,8 @@ function foodWrappingProductPage(product) {
   <section class="section two-col"><div><p class="eyebrow">OEM and private label</p><h2>From artwork to export carton</h2><ol class="process-list"><li>Define material, application and dimensions</li><li>Review artwork, colors and print coverage</li><li>Approve a representative product and packaging sample</li><li>Confirm pack count, labels and master cartons</li><li>Link the final order to the approved specification</li></ol></div><div><p class="eyebrow">Packaging options</p><h2>Plan the selling format</h2><ul class="check-list"><li>Bulk sheets or rolls</li><li>Interfolded or dispenser formats where applicable</li><li>Retail pack counts and private-label artwork</li><li>Inner packs, labels and master cartons</li><li>Pallet and container information upon request</li></ul></div></section>
   <section class="section two-col" id="quote"><div><p class="eyebrow">Quote request</p><h2>Send a product-level brief</h2><p>Please confirm technical requirements before ordering. The detailed form helps LANGMAI check material, converting, printing, documents and packaging together.</p></div>${foodWrappingLeadForm(product)}</section>
   <section class="section faq"><p class="eyebrow">FAQ</p><h2>${esc(product.cardTitle)} FAQ</h2>${faq.map(([q, a]) => `<details><summary>${esc(q)}</summary><p>${esc(a)}</p></details>`).join("")}</section>
-  <section class="section"><h2>Related food wrapping paper</h2><div class="link-grid">${wrappingProducts.map((item) => `<a href="/products/${item.slug}/">${esc(item.cardTitle)}</a>`).join("")}<a href="/products/food-wrapping-paper/">Food Wrapping Paper Overview</a><a href="/inquiry/">Contact LANGMAI</a></div></section>`;
+  <section class="section"><h2>Related food wrapping paper</h2><div class="link-grid">${wrappingProducts.map((item) => `<a href="/products/${item.slug}/">${esc(item.cardTitle)}</a>`).join("")}<a href="/products/food-wrapping-paper/">Food Wrapping Paper Overview</a><a href="/inquiry/">Contact LANGMAI</a></div></section>
+  ${relatedGuidesBlock(product.slug)}`;
   return layout({
     route: `/products/${product.slug}/`,
     title: product.seoTitle,
@@ -1456,7 +1458,8 @@ function cakeCupsProductPage(product) {
     ${leadForm("Custom Cake Cups")}
   </section>
   <section class="section faq"><p class="eyebrow">FAQ</p><h2>Cake Cups Buyer FAQ</h2>${faq.map(([q, a]) => `<details><summary>${esc(q)}</summary><p>${esc(a)}</p></details>`).join("")}</section>
-  <section class="section"><h2>Related Bakery Packaging</h2><div class="link-grid"><a href="/products/muffin-baking-cups/">Muffin Baking Cups</a><a href="/products/tulip-muffin-cups/">Tulip Muffin Cups</a><a href="/products/custom-printed-baking-paper/">Custom Printed Baking Paper</a><a href="/applications/bakery/">Bakery Packaging Solutions</a></div></section>`;
+  <section class="section"><h2>Related Bakery Packaging</h2><div class="link-grid"><a href="/products/muffin-baking-cups/">Muffin Baking Cups</a><a href="/products/tulip-muffin-cups/">Tulip Muffin Cups</a><a href="/products/custom-printed-baking-paper/">Custom Printed Baking Paper</a><a href="/applications/bakery/">Bakery Packaging Solutions</a></div></section>
+  ${relatedGuidesBlock(product.slug)}`;
   return layout({
     route: "/products/cake-cups/",
     title: "Custom Cupcake Liners & Muffin Cups Wholesale | Greaseproof",
@@ -1612,7 +1615,8 @@ function paperStrawsProductPage(product) {
   </section>
   <section class="section premium-rfq" id="quote"><div><p class="eyebrow">Sample & quotation</p><h2>Start with Your Beverage and Target Use Duration</h2><p>Include straight or bendable style, diameter, length, drink, temperature, use duration, artwork, packing, destination and estimated quantity.</p></div>${leadForm("Custom Paper Straws")}</section>
   <section class="section faq"><p class="eyebrow">FAQ</p><h2>Paper Straws Buyer FAQ</h2>${faq.map(([q, a]) => `<details><summary>${esc(q)}</summary><p>${esc(a)}</p></details>`).join("")}</section>
-  <section class="section"><h2>Related Beverage Packaging Paths</h2><div class="link-grid"><a href="/applications/cafe/">Cafe & Beverage Applications</a><a href="/custom-oem/">Custom OEM Process</a><a href="/compliance/">Compliance Center</a><a href="/products/party-accessories/">Party Paper Accessories</a></div></section>`;
+  <section class="section"><h2>Related Beverage Packaging Paths</h2><div class="link-grid"><a href="/applications/cafe/">Cafe & Beverage Applications</a><a href="/custom-oem/">Custom OEM Process</a><a href="/compliance/">Compliance Center</a><a href="/products/party-accessories/">Party Paper Accessories</a></div></section>
+  ${relatedGuidesBlock(product.slug)}`;
   return layout({
     route: "/products/paper-straws/",
     title: "Custom Paper Straws Manufacturer | Bendable & Printed Straws | LANGMAI",
@@ -1675,6 +1679,45 @@ function sustainableProductPage(product) {
     schema: [productSchema(product), faqSchema(product.faq)],
     bodyClass: "sustainable-product-page",
   });
+}
+
+// Product page -> the buyer guides that answer the questions buyers ask right
+// before they specify. Only products listed here render the block, so no page
+// gets an empty section. Keep 2-3 guides per product and vary the anchor text.
+const PRODUCT_GUIDES = {
+  "baking-parchment-paper": [
+    ["Baking paper HS code and customs classification", "/resources/food-packaging-paper-hs-codes-customs-classification-guide/"],
+    ["Does baking paper expire? Shelf life explained", "/resources/paper-food-packaging-shelf-life-best-before-guide/"],
+    ["Grease resistance Kit levels for baking paper", "/resources/grease-resistance-kit-levels-explained-wholesale-guide/"],
+  ],
+  "cake-cups": [
+    ["Baking cups HS codes and US import tariffs", "/resources/baking-cups-us-import-tariff-hs-codes-anti-dumping-guide/"],
+    ["Cupcake liner grease resistance testing", "/resources/cupcake-liner-grease-resistance-testing-guide/"],
+    ["Paper vs foil baking cups compared", "/resources/paper-vs-foil-baking-cups-wholesale-guide/"],
+  ],
+  "paper-straws": [
+    ["Individually wrapped paper straws wholesale guide", "/resources/individually-wrapped-paper-straws-wholesale-guide/"],
+    ["Paper straws wholesale for foodservice and retail", "/resources/paper-straws-wholesale-foodservice-retail-buyers/"],
+  ],
+  "greaseproof-paper": [
+    ["Grease resistance Kit levels explained", "/resources/grease-resistance-kit-levels-explained-wholesale-guide/"],
+    ["PFAS-free greaseproof paper buying checklist", "/resources/pfas-free-greaseproof-paper-food-packaging-buyers/"],
+    ["Greaseproof vs glassine paper compared", "/resources/greaseproof-vs-glassine-paper-wholesale-guide/"],
+  ],
+  "custom-printed-baking-paper": [
+    ["Custom printed parchment paper companies compared", "/resources/top-10-custom-printed-parchment-paper-companies/"],
+    ["Low MOQ custom printed parchment paper", "/resources/low-moq-custom-printed-parchment-paper-buyers-guide/"],
+    ["Custom printed parchment print methods", "/resources/custom-printed-parchment-paper-print-methods-small-batch/"],
+  ],
+};
+
+function relatedGuidesBlock(slug) {
+  const guides = PRODUCT_GUIDES[slug];
+  if (!guides || !guides.length) return "";
+  return `<section class="product-block">
+        <h2>Buyer guides for this product</h2>
+        <div class="link-grid">${guides.map(([text, href]) => `<a href="${href}">${esc(text)}</a>`).join("")}</div>
+      </section>`;
 }
 
 function productPage(product) {
@@ -1783,6 +1826,7 @@ function productPage(product) {
         <h2>Related categories</h2>
         <div class="link-grid">${related.map((p) => `<a href="/products/${p.slug}/">${esc(p.title)}</a>`).join("")}<a href="/customization/">Custom printed baking cups process</a></div>
       </section>
+      ${relatedGuidesBlock(product.slug)}
     </div>
     ${ipStickyCard(product.title)}
   </section>`;
@@ -2801,6 +2845,7 @@ function organizationSchema() {
 function websiteSchema() {
   return { "@context": "https://schema.org", "@type": "WebSite", name: "LANGMAI", url: baseUrl };
 }
+
 
 function breadcrumbSchema(route, title) {
   const parts = route.split("/").filter(Boolean);

@@ -51,7 +51,7 @@ Don't guess on GSM or coating weights. We manufacture <a href="/products/baking-
 
 ## 2. How Grease Resistance Works — and How It Is Specified
 
-Because both papers rely on refining, grease resistance is measured the same way: the KIT test (TAPPI T559), where increasingly aggressive oil mixtures are dropped onto the sheet until one penetrates. Higher KIT numbers mean stronger resistance.
+Because both papers rely on refining, grease resistance is measured the same way: the KIT test (TAPPI T559), where increasingly aggressive oil mixtures are dropped onto the sheet until one penetrates. Higher KIT numbers mean stronger resistance. For the full scale and how to specify it, see [grease resistance Kit levels](/resources/grease-resistance-kit-levels-explained-wholesale-guide/).
 
 - Standard greaseproof: KIT 6 to 8, suitable for pastries, cookies and moderate-contact wraps.
 - High-performance greaseproof: KIT 10 to 12, required for burger wraps, fried food liners and long-hold oily applications.

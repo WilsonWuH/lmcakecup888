@@ -2,13 +2,13 @@
 
 ## SEO Information
 
-SEO Title: Grease Resistance Kit Levels Explained: Wholesale Paper Guide
+SEO Title: Greaseproof Paper Kit Levels 1-12: Which Kit Do You Need?
 
-H1: Kit Levels Explained: Specifying Grease Resistance in Food Packaging Paper
+H1: Greaseproof Paper Kit Levels 1-12: Which Kit Do You Need?
 
 URL Slug: /resources/grease-resistance-kit-levels-explained-wholesale-guide/
 
-Meta Description: A wholesale buyer guide to grease resistance Kit levels in food packaging paper: what the Kit rating scale means, Cobb and turpentine tests, matching Kit level to application and writing it into specifications.
+Meta Description: Kit 1-3 for dry bakery, 4-6 for wraps, 7-10 for fatty warm food, 11-12 for hot long contact. Learn the TAPPI T559 test and how to specify it correctly.
 
 Primary Keyword: grease resistance kit levels explained
 
@@ -24,7 +24,16 @@ Image 2 File: blog/grease-resistance-kit-levels-explained-wholesale-guide-grease
 
 ## Introduction
 
-Ask three suppliers for "greaseproof paper" and you may receive three sheets that behave completely differently against fried pastry, salad dressing and warm chocolate. The word greaseproof describes a family of papers, not a performance level. The industry's common answer to this ambiguity is the Kit rating — a numbered scale that expresses how strongly a paper resists penetration by oils and fats. For wholesale buyers, Kit level is the difference between a specification that survives supplier changes and a purchasing habit that quietly produces stained cartons, translucent wraps and customer complaints. Buyers comparing these specifications can review our [pre-cut parchment paper sheets and rounds](/products/baking-parchment-paper/) programme, where coating weight, base grammage and release values are documented per construction. Cup programmes built around Kit ratings, such as the fluted and formed [cake cups](/products/cake-cups/) range, follow the same specification logic.
+| Kit level | Typical use |
+|---|---|
+| Kit 1-3 | Dry or low-fat contact: interleaving paper, bakery tissue |
+| Kit 4-6 | General-purpose grease resistance: sandwich wraps, basket liners, light bakery |
+| Kit 7-10 | High resistance: burger wraps, fried snacks, oily pastry, deli meats and other fatty, warm or extended-contact uses |
+| Kit 11-12 | Maximum on the scale: oils contacting the paper hot or for very long durations |
+
+Kit level is not a case of higher being better — buying Kit 10 for a dry application only costs more. Choose the level from the fat exposure the paper actually faces, then ask the supplier for a TAPPI T559 report.
+
+Ask three suppliers for "[greaseproof paper](/products/greaseproof-paper/)" and you may receive three sheets that behave completely differently against fried pastry, salad dressing and warm chocolate. The word greaseproof describes a family of papers, not a performance level. The industry's common answer to this ambiguity is the Kit rating — a numbered scale that expresses how strongly a paper resists penetration by oils and fats. For wholesale buyers, Kit level is the difference between a specification that survives supplier changes and a purchasing habit that quietly produces stained cartons, translucent wraps and customer complaints. Buyers comparing these specifications can review our [pre-cut parchment paper sheets and rounds](/products/baking-parchment-paper/) programme, where coating weight, base grammage and release values are documented per construction. Cup programmes built around Kit ratings, such as the fluted and formed [cake cups](/products/cake-cups/) range, follow the same specification logic.
 
 This guide explains what Kit levels are and how the scale is constructed, which test methods sit behind the number, how to match a Kit level to real applications, where Kit ratings have limits, and how to write grease resistance into a specification your supplier can certify lot by lot. Buyers verifying these specifications can review the [certificate library](/factory-certificates/) alongside supplier documentation requests.
 

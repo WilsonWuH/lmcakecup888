@@ -2,13 +2,13 @@
 
 ## SEO Information
 
-SEO Title: Shelf-Life and Best-Before Labelling for Paper Food Packaging
+SEO Title: Does Baking Paper Expire? Shelf Life 24-60 Months Explained
 
-H1: Shelf-Life and Best-Before Labelling for Paper Food Packaging: A Wholesale Buyer's Guide
+H1: Does Baking Paper Expire? Shelf Life 24-60 Months Explained
 
 URL Slug: /resources/paper-food-packaging-shelf-life-best-before-guide/
 
-Meta Description: How shelf life and best-before dates work for paper food packaging: why paper degrades, what buyers should specify, how date labelling rules apply to packaging versus food, and evidence to request from suppliers.
+Meta Description: Paper packaging has no best-before date like food. Suppliers usually guarantee performance for 24-60 months if stored sealed at 10-25C and 50-65% RH.
 
 Primary Keyword: paper food packaging shelf life
 
@@ -23,6 +23,10 @@ Image 1 File: blog/paper-food-packaging-shelf-life-best-before-guide-main.webp
 Image 2 File: blog/paper-food-packaging-shelf-life-best-before-guide-detail.webp
 
 ## Introduction
+
+Quick answer: No - paper food packaging does not expire like food, and in most markets it is not required to carry a best-before date. What suppliers declare is a performance guarantee: typically 24-60 months from production, provided the paper is stored sealed at about 10-25C and 50-65% relative humidity, and used first-in, first-out. Past that period the right response is retesting, not automatic disposal.
+
+The most directly usable step for most buyers: print a production date plus lot code on cases and inner packs rather than a best-before date. See [Date Labelling on Packs: What to Print and Why](#4-date-labelling-on-packs-what-to-print-and-why).
 
 Food buyers are fluent in best-before dates on the products they sell, but the packaging materials themselves raise different and often misunderstood questions. Does baking paper expire? Should cake cups carry a date? What does a supplier's "two-year shelf life" actually promise, and who decides when a carton of liners sitting in a warehouse for three years is still fit for use? Every document in our compliance library is tied to a specific construction; see how the [custom printed baking parchment paper](/products/baking-parchment-paper/) programme aligns test reports with the exact grade supplied. The same questions decide acceptance for [paper cake cups](/products/cake-cups/), whose coatings and inks age on their own schedule.
 

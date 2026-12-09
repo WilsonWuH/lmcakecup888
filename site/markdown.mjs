@@ -18,7 +18,7 @@ export function field(text, label) {
 
 export function renderInline(text) {
   const placeholders = [];
-  let safe = esc(text).replace(/\[([^\]]+)\]\((\/[^)\s]+|https:\/\/[^)\s]+)\)/g, (_, label, href) => {
+  let safe = esc(text).replace(/\[([^\]]+)\]\((\/[^)\s]+|https:\/\/[^)\s]+|#[^)\s]+)\)/g, (_, label, href) => {
     const token = `@@LINK${placeholders.length}@@`;
     const external = href.startsWith("https://") ? ` target="_blank" rel="noopener noreferrer"` : "";
     placeholders.push(`<a href="${esc(href)}"${external}>${label}</a>`);
@@ -43,10 +43,32 @@ export function parseTableRow(line) {
     .map((cell) => cell.trim());
 }
 
+// Stable in-page anchor ids for headings, so a page can link to its own
+// sections (e.g. a quick-answer table jumping to each heading). Purely
+// additive: markup shape is unchanged apart from the id attribute.
+export function headingId(text, used) {
+  const base = String(text ?? "")
+    .toLowerCase()
+    .replace(/&amp;/g, " and ")
+    .replace(/[^a-z0-9]+/g, "-")
+    .replace(/^-+|-+$/g, "")
+    .slice(0, 60)
+    .replace(/-+$/g, "");
+  let id = base || "section";
+  let n = 2;
+  while (used.has(id)) {
+    id = `${base || "section"}-${n}`;
+    n += 1;
+  }
+  used.add(id);
+  return id;
+}
+
 export function renderMarkdown(markdown, options = {}) {
   const ctaHref = options.ctaHref || "/inquiry/";
   const lines = markdown.split(/\r?\n/);
   const html = [];
+  const usedIds = new Set();
   let list = null;
   let table = null;
   const closeList = () => {
@@ -88,10 +110,12 @@ export function renderMarkdown(markdown, options = {}) {
     closeTable();
     if (line.startsWith("### ")) {
       closeList();
-      html.push(`<h3>${renderInline(line.slice(4))}</h3>`);
+      const text = line.slice(4);
+      html.push(`<h3 id="${headingId(text, usedIds)}">${renderInline(text)}</h3>`);
     } else if (line.startsWith("## ")) {
       closeList();
-      html.push(`<h2>${renderInline(line.slice(3))}</h2>`);
+      const text = line.slice(3);
+      html.push(`<h2 id="${headingId(text, usedIds)}">${renderInline(text)}</h2>`);
     } else if (line.startsWith("- ")) {
       if (list !== "ul") {
         closeList();

@@ -2,13 +2,13 @@
 
 ## SEO Information
 
-SEO Title: Food Packaging Paper HS Codes & Customs Classification Guide
+SEO Title: Baking & Packaging Paper HS Code: 4811, 4819 or 4823?
 
-H1: Food Packaging Paper HS Codes and Customs Classification: Importer Guide
+H1: Baking & Packaging Paper HS Code: 4811, 4819 or 4823?
 
 URL Slug: /resources/food-packaging-paper-hs-codes-customs-classification-guide/
 
-Meta Description: Classify food packaging paper for import with a guide to HS headings 4811, 4819 and 4823, coating-based classification logic, country-specific tariff codes, documentation and audit readiness.
+Meta Description: Baking paper is usually HS 4811 if silicone-coated, 4819 for cartons and bags, 4823 for other converted paper. Check coating, form and national codes.
 
 Primary Keyword: food packaging paper HS code
 
@@ -24,7 +24,15 @@ Image 2 File: blog/food-packaging-paper-hs-codes-customs-classification-guide-co
 
 ## Introduction
 
-When a container of baking paper or paper cake cups arrives at port, the food-contact compliance file is not what customs looks at first. The tariff classification is. A wrong HS code can hold a shipment, trigger retroactive duty claims, or expose the importer to penalties long after the goods have shipped to customers, and paper packaging is a category where classification genuinely requires judgment: the same product can fall under different headings depending on coating, format and whether it is presented with food. Every document in our compliance library is tied to a specific construction; see how the [private-label parchment paper supplier](/products/baking-parchment-paper/) programme aligns test reports with the exact grade supplied. Finished [bakery cups](/products/cake-cups/) can sit in a different heading than the same paper in sheet form, so construction decides the code before the paperwork does.
+Quick answer: Check coating first, then form. Silicone-coated baking parchment is usually examined under HS 4811. Paper cartons, boxes and bags for packing goods fall under 4819. Other converted paper articles that fit neither heading fall under 4823. These are the international headings only - your destination country adds digits, and the final code and duty depend on the exact construction. Use the guide below, then confirm the full code with your broker or a binding ruling.
+
+| What you are importing | Usual HS heading |
+|---|---|
+| Silicone-coated baking parchment and other coated or impregnated paper | [HS 4811](#heading-4811-coated-impregnated-or-covered-paper) |
+| Paper cartons, boxes, bags and other packaging containers | [HS 4819](#heading-4819-cartons-bags-and-packaging-containers) |
+| Other converted paper articles that fit neither heading | [HS 4823](#heading-4823-other-converted-paper) |
+
+When a container of baking paper or [paper cake cups](/products/cake-cups/) arrives at port, the food-contact compliance file is not what customs looks at first. The tariff classification is. A wrong HS code can hold a shipment, trigger retroactive duty claims, or expose the importer to penalties long after the goods have shipped to customers, and paper packaging is a category where classification genuinely requires judgment: the same product can fall under different headings depending on coating, format and whether it is presented with food. Every document in our compliance library is tied to a specific construction; see how the [private-label parchment paper supplier](/products/baking-parchment-paper/) programme aligns test reports with the exact grade supplied. Finished [bakery cups](/products/cake-cups/) can sit in a different heading than the same paper in sheet form, so construction decides the code before the paperwork does.
 
 This guide explains how food packaging paper is classified under the Harmonized System, which headings matter most for baking paper, cake cups and related food-paper products, how country-specific tariff schedules extend the six-digit codes, and how importers can build a classification file that survives a customs audit. It is written for importers, purchasing teams and brokers; it explains the logic but does not replace a binding ruling or advice from a licensed customs professional in your market. Buyers verifying these specifications can review the [certificate library](/factory-certificates/) alongside supplier documentation requests.
 
@@ -57,7 +65,7 @@ Don't guess on GSM or coating weights. We manufacture <a href="/products/baking-
 
 ### Heading 4811: coated, impregnated or covered paper
 
-Heading 4811 covers paper coated, impregnated or covered with substances such as silicone, wax, plastics or other coatings. Silicone-coated baking parchment is the classic example and is typically classified here, with subheadings depending on the coating type and product form. Most greaseproof-treated and release-paper products a bakery imports will be examined against 4811 first. Buyers should describe the coating accurately on the commercial invoice, because "parchment", "silicone-coated" and "greaseproof" point customs toward different subheading checks.
+Heading 4811 covers paper coated, impregnated or covered with substances such as silicone, wax, plastics or other coatings. Silicone-coated baking parchment is the classic example and is typically classified here, with subheadings depending on the coating type and product form. Most greaseproof-treated and release-paper products a bakery imports will be examined against 4811 first. Buyers should describe the coating accurately on the commercial invoice, because "parchment", "silicone-coated" and "greaseproof" point customs toward different subheading checks. For the sheet material itself, see our [baking parchment paper wholesale](/products/baking-parchment-paper/) specifications.
 
 ### Heading 4819: cartons, bags and packaging containers
 
